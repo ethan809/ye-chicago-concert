@@ -25,7 +25,7 @@ const artist=new THREE.Group();scene.add(artist);const skin=mat(0x47332c),cloth=
 // A genuine textured, rigged GLB character replaces the fallback geometry once loaded.
 // This is a licensed stand-in performer, not a scan or likeness of Ye.
 let artistMixer=null;
-new GLTFLoader().load('./models/CesiumMan.glb',gltf=>{
+new GLTFLoader().load('https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMan/glTF-Binary/CesiumMan.glb',gltf=>{
   const model=gltf.scene;model.updateMatrixWorld(true);
   const bounds=new THREE.Box3().setFromObject(model),size=new THREE.Vector3(),center=new THREE.Vector3();
   bounds.getSize(size);bounds.getCenter(center);
